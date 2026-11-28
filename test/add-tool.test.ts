@@ -44,7 +44,11 @@ describe("AddTransactionTool", () => {
       description: "Test addition",
       postings: [
         { account: "assets:bank:checking", amount: "-$10.00" },
-        { account: "expenses:misc", amount: "$10.00" },
+        {
+          account: "expenses:misc",
+          amount: "$10.00",
+          tags: { project: "demo", category: "office" },
+        },
       ],
     });
 
@@ -54,6 +58,10 @@ describe("AddTransactionTool", () => {
     const journalContents = await fs.readFile(journalPath, "utf8");
     expect(journalContents).toContain("2025-02-02 Test addition");
     expect(journalContents).toContain("assets:bank:checking  -$10.00");
+
+    expect(journalContents).toContain(
+      "expenses:misc  $10.00  ; project: demo, category: office",
+    );
 
     const files = await fs.readdir(tempDir);
     expect(files.some((file) => file.startsWith("master.journal.bak-"))).toBe(
