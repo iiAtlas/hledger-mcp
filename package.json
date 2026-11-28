@@ -38,7 +38,7 @@
     "format": "prettier --write .",
     "debug": "npx @modelcontextprotocol/inspector node",
     "mcpb:validate": "npx @anthropic-ai/mcpb validate manifest.json",
-    "mcpb:pack": "npm ci && npm run build && npx @anthropic-ai/mcpb pack . hledger-mcp-v$npm_package_version.mcpb",
+    "mcpb:pack": "npm ci --include=dev && npm run build && npm ci --omit=dev && npx @anthropic-ai/mcpb pack . hledger-mcp-v$npm_package_version.mcpb",
     "mcpb:sign-dev": "npx @anthropic-ai/mcpb sign hledger-mcp-v$npm_package_version.mcpb --self-signed",
     "mcpb:verify": "npx @anthropic-ai/mcpb verify hledger-mcp-v$npm_package_version.mcpb",
     "mcpb:info": "npx @anthropic-ai/mcpb info hledger-mcp-v$npm_package_version.mcpb",
@@ -64,6 +64,6 @@
     "typescript-eslint": "^8.74.0"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   }
 }

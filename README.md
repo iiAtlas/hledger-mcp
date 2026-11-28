@@ -82,7 +82,7 @@ Create artifacts from the journal data:
 - **HLedger** must be installed and accessible in your system PATH
   - Install from [hledger.org](https://hledger.org/)
   - Verify installation: `hledger --version`
-- **Node.js** v18 or higher
+- **Node.js** v22 or higher
 
 ## Usage
 
