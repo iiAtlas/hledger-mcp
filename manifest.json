@@ -2,7 +2,7 @@
   "manifest_version": "0.2",
   "name": "@iiatlas/hledger-mcp",
   "display_name": "HLedger MCP Server",
-  "version": "1.0.5",
+  "version": "2.0.0",
   "description": "Interact with your HLedger accounting journals.",
   "long_description": "Double entry plain text accounting, right in your LLM! This MCP enables comprehensive read, and (optional) write access to your local HLedger accounting journals.",
   "author": {
@@ -13,7 +13,7 @@
   "homepage": "https://github.com/iiAtlas/hledger-mcp",
   "documentation": "https://github.com/iiAtlas/hledger-mcp#README",
   "support": "https://github.com/iiAtlas/hledger-mcp/issues",
-  "icon": "images/hledger-mcp-icon.jpg",
+  "icon": "images/hledger-mcp-icon.png",
   "screenshots": [
     "images/spending-summary-graph.png",
     "images/spending-summary-static.png"
@@ -134,6 +134,11 @@
       "description": "Generate and optionally append closing/opening transactions"
     }
   ],
+  "compatibility": {
+    "runtimes": {
+      "node": ">=22.0.0"
+    }
+  },
   "user_config": {
     "readOnly": {
       "type": "boolean",

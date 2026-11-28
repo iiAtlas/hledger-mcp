@@ -1,6 +1,6 @@
 {
   "name": "@iiatlas/hledger-mcp",
-  "version": "1.0.5",
+  "version": "2.0.0",
   "description": "HLedger MCP server - A Model Context Protocol bridge for HLedger accounting software",
   "keywords": [
     "hledger",
@@ -38,32 +38,32 @@
     "format": "prettier --write .",
     "debug": "npx @modelcontextprotocol/inspector node",
     "mcpb:validate": "npx @anthropic-ai/mcpb validate manifest.json",
-    "mcpb:pack": "npm ci && npm run build && npx @anthropic-ai/mcpb pack . hledger-mcp-v$npm_package_version.mcpb",
+    "mcpb:pack": "npm ci --include=dev && npm run build && npm ci --omit=dev && npx @anthropic-ai/mcpb pack . hledger-mcp-v$npm_package_version.mcpb",
     "mcpb:sign-dev": "npx @anthropic-ai/mcpb sign hledger-mcp-v$npm_package_version.mcpb --self-signed",
     "mcpb:verify": "npx @anthropic-ai/mcpb verify hledger-mcp-v$npm_package_version.mcpb",
     "mcpb:info": "npx @anthropic-ai/mcpb info hledger-mcp-v$npm_package_version.mcpb",
     "npm:publish": "npm publish --access public"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.1",
-    "zod": "^3.25.76"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@eslint/js": "^9.36.0",
+    "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.5.2",
-    "@typescript-eslint/eslint-plugin": "^8.44.1",
-    "@typescript-eslint/parser": "^8.44.1",
-    "eslint": "^9.36.0",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^16.4.0",
-    "jest": "^30.1.3",
-    "prettier": "^3.3.3",
-    "ts-jest": "^29.4.4",
-    "typescript": "^5.9.2",
-    "typescript-eslint": "^8.44.1"
+    "@types/node": "^24.19.4",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.14.0",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.1",
+    "ts-jest": "^29.4.15",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   }
 }

@@ -128,11 +128,7 @@ const closeTool = new CloseTool(journalFilePath, {
 // Create server instance
 const server = new McpServer({
   name: "hledger-mcp",
-  version: "1.0.5",
-  capabilities: {
-    resources: {},
-    tools: {},
-  },
+  version: "2.0.0",
 });
 
 // Register tool handlers

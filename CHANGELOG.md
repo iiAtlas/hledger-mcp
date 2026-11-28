@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.0]
+
+- **Breaking change.** Node.js 22 or newer is required. If you use Node.js 18 or 20, upgrade Node.js before installing this release.
+- Updated the MCP SDK to 1.32.2 and Zod to 4.6.7, and refreshed the development dependencies.
+- Fixed MCPB packaging by using a PNG icon and including only production dependencies.
+
 ## [1.0.5]
 
 - Added `hledger_find_entry`, `hledger_remove_entry`, and `hledger_replace_entry` tools for locating and editing journal transactions
